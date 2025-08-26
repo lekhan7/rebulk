@@ -1,0 +1,98 @@
+/* Background with glowing gradient */
+.followus-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e1e2f, #3a0ca3, #7209b7, #f72585);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Gradient background animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Social section layout */
+.social-section {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+/* Social cards */
+.social-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+  transition: all 0.4s ease;
+}
+
+.social-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 0 35px rgba(255, 255, 255, 0.6);
+}
+
+/* Social images */
+.social-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.35);
+}
+
+.social-card img:hover {
+  transform: scale(1.15) rotate(3deg);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.8);
+}
+
+/* Social text glowing */
+.social-card h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  text-shadow: 0 0 10px #fff, 0 0 20px #f72585, 0 0 30px #7209b7;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #fff, 0 0 15px #7209b7, 0 0 20px #f72585;
+  }
+  to {
+    text-shadow: 0 0 20px #fff, 0 0 25px #3a0ca3, 0 0 40px #f72585;
+  }
+}
+
+/* Logo styling */
+.logo-container {
+  margin-top: 50px;
+}
+
+.site-logo {
+  width: 150px;
+  filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.6));
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.site-logo:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 40px rgba(255, 255, 255, 1));
+}
+.links{
+    all:unset;
+    font-size: large;
+}

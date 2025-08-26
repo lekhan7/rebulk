@@ -1,0 +1,107 @@
+.maincon {
+  display: flex;
+  height: 100vh; 
+    margin-top: 10px;
+}
+
+/* Left side */
+
+
+
+
+.col1 p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 600px;
+
+  /* Soft warm white with slight orange tint */
+  color: #ffe9d6;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4); /* glow for readability */
+}
+
+
+/* Right side */
+/* Right side */
+.col2 {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(104deg, rgba(36, 66, 112, 1), rgba(79, 5, 75, 1) 100%);
+  color: #ffffff;
+  padding: 20px; /* space inside */
+}
+.col2 img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* smooth hover */
+  cursor: pointer;
+}
+
+.col2 img:hover {
+  transform: scale(1.1); /* bigger pop */
+  box-shadow: 
+    0 0 15px rgba(123, 31, 162, 0.8),   /* purple glow */
+    0 0 30px rgba(25, 118, 210, 0.7),   /* blue glow */
+    0 0 45px rgba(123, 31, 162, 0.6);   /* deeper purple */
+}
+/* Left side */
+.col1 {
+  flex: 1;
+  min-height: 100vh;
+  display: flex;
+  border: none;
+  border-bottom-left-radius: 10px;
+  flex-direction: column;
+  justify-content: center;   /* center vertically */
+  align-items: flex-start;   /* push content to the left */
+  text-align: left;          /* align text left */
+  padding-left: 60px;        /* medium margin from left */
+  background: linear-gradient(104deg,rgba(79, 5, 75, 1) 0%, rgba(36, 66, 112, 1) 100%);
+  color: #ffffff;
+}
+
+.brand-name {
+  font-family: 'Montserrat';
+  font-size: 3.8rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+.glow-btn {
+  all:unset;
+  position: relative;
+  padding: 12px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  z-index: 1;
+  overflow: hidden;
+
+  /* Gradient background */
+  background: linear-gradient(270deg, #ff00ff, #00ffff, #ff9900, #ff00ff);
+  background-size: 800% 800%;
+
+  /* Animate the gradient */
+  animation: gradientMove 6s ease infinite;
+
+  /* Glow effect */
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.7),
+              0 0 40px rgba(0, 255, 255, 0.7),
+              0 0 60px rgba(255, 153, 0, 0.7);
+  transition: transform 0.2s ease-in-out;
+}
+
+.glow-btn:hover {
+  transform: scale(1.1); /* zoom on hover */
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

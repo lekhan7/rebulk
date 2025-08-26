@@ -1,0 +1,197 @@
+/* Container */
+.resume-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Layout */
+.resume-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+}
+
+.resume-sidebar {
+  background: #f4f6f9;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.resume-main {
+  padding: 10px 20px;
+}
+
+/* Profile */
+.resume-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.resume-name {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.resume-role {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Contact */
+.resume-contact {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.resume-contact h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 4px;
+}
+
+.resume-contact a {
+  display: block;
+  color: #0077b5;
+  margin-top: 4px;
+  text-decoration: none;
+}
+
+.resume-contact a:hover {
+  text-decoration: underline;
+}
+
+/* Main sections */
+.resume-main section {
+  margin-bottom: 20px;
+}
+
+.resume-main h2 {
+  font-size: 1.3rem;
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  color: #222;
+}
+
+.resume-main p,
+.resume-main li {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+/* Other */
+.loading, .no-resume {
+  text-align: center;
+  margin-top: 50px;
+  color: #777;
+}
+.dwnloadbtn{
+  all:unset;
+  background:rgb(58, 241, 58);
+  text-align: center;
+  color: black;
+  font-size: larger;
+height:fit-content;
+width: 100px;
+  border-radius: 10px;
+align-items: center;
+
+}
+.download-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dwnloadbtn:hover{
+  background:rgb(2, 194, 2);
+}
+
+
+/* edit.css */
+
+.edit-container {
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  margin-left: 20px;
+
+}
+
+.editbtn {
+  background: linear-gradient(135deg, #6a11cb, #2575fc); /* gradient */
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Hover Effect */
+.editbtn:hover {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+
+/* Active (clicked) */
+.editbtn:active {
+  transform: scale(0.96);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+/* download.css */
+
+.download-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.dwnloadbtn {
+  background: linear-gradient(135deg, #00c853, #00bfa5); /* green → teal gradient */
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Hover effect */
+.dwnloadbtn:hover {
+  background: linear-gradient(135deg, #00bfa5, #00c853);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Active (click press) */
+.dwnloadbtn:active {
+  transform: scale(0.96);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}

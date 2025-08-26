@@ -1,0 +1,98 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #e0c3fc, #8ec5fc); /* gradient navbar */
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Brand name */
+.navbar .brand {
+  font-size: 1.8rem;
+  font-weight: 900;
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 2px;
+  cursor: pointer;
+
+  /* Gradient text effect */
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Links container */
+.navbar-links {
+  display: flex;
+  gap: 25px;
+   font-weight: bold;
+}
+
+/* Each link */
+.navbar-links a {
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #1e293b;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+
+/* Hover underline animation */
+.navbar-links a::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #1e293b;
+  transition: width 0.3s;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+}
+
+.navbar-links a:hover::after {
+  width: 100%;
+}
+
+.navbar-links a:hover {
+  color: #111827;
+}
+
+/* Responsive (mobile view) */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  
+   
+  }
+
+  .navbar-links {
+    flex-direction: column;
+   
+    align-items: center;
+  }
+}
+
+.loginbtn {
+  background: #ffffff; 
+  color: #1e293b;     
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 50px; 
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  text-decoration: none;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.15); 
+}
+
+.loginbtn:hover {
+  background: #f3f4f6;  
+  transform: scale(1.05);
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.2);
+}
+

@@ -1,0 +1,252 @@
+/* builder.css */
+
+.builder-container {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 25px;
+    background: linear-gradient(135deg, #f9fafb, #eef2ff);
+    border-radius: 16px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+    font-family: "Poppins", sans-serif;
+    animation: fadeIn 0.8s ease-in-out;
+  }
+  
+  /* Step Wrapper */
+  .step {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    animation: slideUp 0.6s ease-in-out;
+  }
+  
+  .label {
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #374151;
+    display: flex;
+    flex-direction: column;
+    font-size: 15px;
+  }
+  
+  /* Input Fields */
+  .input-text,
+  .input-file,
+  .input-number,
+  .textarea {
+    padding: 12px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    background: linear-gradient(145deg, #ffffff, #f3f4f6);
+    box-shadow: inset 2px 2px 6px rgba(0, 0, 0, 0.05),
+                inset -2px -2px 6px rgba(255, 255, 255, 0.8);
+    transition: all 0.3s ease-in-out;
+  }
+  
+  /* Focus Effect */
+  .input-text:focus,
+  .input-file:focus,
+  .input-number:focus,
+  .textarea:focus {
+    border: 2px solid transparent;
+    background-image: linear-gradient(white, white),
+      linear-gradient(90deg, #6366f1, #ec4899);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 12px rgba(99, 102, 241, 0.5);
+  }
+  
+  /* Textarea */
+  .textarea {
+    min-height: 100px;
+    resize: vertical;
+  }
+  
+  /* Buttons */
+  .btn {
+    padding: 12px 18px;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  /* Button Hover Shine Animation */
+  .btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: skewX(-25deg);
+    transition: left 0.5s;
+  }
+  
+  .btn:hover::after {
+    left: 120%;
+  }
+  
+  .btn-next {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    color: white;
+  }
+  
+  .btn-next:hover {
+    background: linear-gradient(135deg, #3730a3, #4f46e5);
+  }
+  
+  .btn-back {
+    background: linear-gradient(135deg, #9ca3af, #6b7280);
+    color: white;
+  }
+  
+  .btn-back:hover {
+    background: linear-gradient(135deg, #4b5563, #374151);
+  }
+  
+  .btn-submit {
+    background: linear-gradient(135deg, #059669, #10b981);
+    color: white;
+  }
+  
+  .btn-submit:hover {
+    background: linear-gradient(135deg, #047857, #059669);
+  }
+  
+  /* Step Padding */
+  .step-1,
+  .step-2,
+  .step-3,
+  .step-4,
+  .step-5,
+  .step-6,
+  .step-7 {
+    padding: 12px 0;
+  }
+  
+  /* Animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(15px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.skill-btn {
+  padding: 10px 18px;
+  border-radius: 20px;
+  border: 2px solid #0073e6;
+  background: white;
+  color: #0073e6;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.skill-btn:hover {
+  background: #0073e6;
+  color: white;
+}
+
+.skill-btn.selected {
+  background: #0073e6;
+  color: white;
+  font-weight: bold;
+}
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.skill-btn {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.skill-btn.selected {
+  background: #4f46e5;
+  color: #fff;
+  border-color: #4f46e5;
+}
+
+.custom-skill-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.input-text {
+  flex: 1;
+  padding: 8px;
+}
+
+.btn-add {
+  background: #22c55e;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.selected-skills {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.selected-skill {
+  background: #e5e7eb;
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 14px;
+}
+.head{
+ font-family:  Geneva;
+
+}
+.headdiv{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e2349457, #f72b797e);
+  border-radius: 15px;
+
+}
+  
